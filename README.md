@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Suhyun Choi
@@ -7,7 +8,7 @@
 Hanyang University ERICA | Robotics Engineering
 
 [![Email](https://img.shields.io/badge/EMAIL-24292F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chsuk02@hanyang.ac.kr)
-[![Blog](https://img.shields.io/badge/BLOG-24292F?style=for-the-badge&logo=tistory&logoColor=white)](https://roadtoengineer.tistory.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-24292F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suhyun-choi-264776424/)
 
 </div>
 
@@ -77,3 +78,4 @@ Reverse distillation-based visual anomaly detection.
 ![OpenCV](https://img.shields.io/badge/OpenCV-26854A?style=flat-square&logo=opencv&logoColor=white)
 ![Open3D](https://img.shields.io/badge/Open3D-475569?style=flat-square)
 ![PCL](https://img.shields.io/badge/PCL-475569?style=flat-square)
+
