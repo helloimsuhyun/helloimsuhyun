@@ -1,36 +1,35 @@
 ### 🤖 Suhyun Choi
 
-Focused on robot vision, 3D perception, and manipulation.
+Robotics Engineering @ Hanyang University ERICA
 
+**Research Interests**
 - 3D Vision & 6D Pose Estimation
 - Robot Calibration & Sensor Fusion
 - Sensor-based Robot Control
 
-🏫 Robotics Engineering @ HYU ERICA  
-🛠️ Python · PyTorch · ROS2 · OpenCV · Open3D · PCL
-📫 chsuk02@hanyang.ac.kr  
+**Tech Stack**  
+Python · PyTorch · ROS 2 · OpenCV · Open3D · PCL
+
+📫 chsuk02@hanyang.ac.kr
 
 ---
 
-### 🔗 Undergraduate Projects
+### 🔗 Selected Projects
 
-- [Robot Manipulation - Bin Picking](https://github.com/helloimsuhyun/robot_manipulation-bin-picking)  
-  RGB-D camera-based 6D pose estimation, grasp pose generation, and force-controlled peg-in-hole manipulation.
+- [Robot Manipulation – Bin Picking](https://github.com/helloimsuhyun/robot_manipulation-bin-picking)  
+  6D pose estimation, grasp planning, and force-controlled manipulation.
 
-- [Multimodal Indoor Security Patrol Robot System](https://github.com/H3cRobotics/capston_h3c_integration)  
-  Industry-academic capstone project with Kakao.  
-  ROS2 integration for perception, robot communication, and GUI visualization.  
-  - [Backend Server & Vision Change Detection](https://github.com/H3cRobotics/capston_patrol_server)  
-    Backend, web GUI, and scene-level change detection pipeline.
+- [H3C Robotics – Autonomous Security Patrol Robot](https://github.com/H3cRobotics)  
+  Multimodal perception, autonomous navigation, and security monitoring.
 
-- [UR5e Virtual Spring–Damper Demo](https://github.com/helloimsuhyun/ur5e-virtual-spring-thesis-demo)  
-  Virtual spring-damper control demo using UR5e.
+- [UR5e Virtual Spring–Damper Control](https://github.com/helloimsuhyun/ur5e-virtual-spring-thesis-demo)  
+  Virtual spring–damper control using UR5e.
 
 - [RD-ConvNeXt Anomaly Detection](https://github.com/helloimsuhyun/rd-convnext-anomaly-detection)  
-  Reverse Distillation-based anomaly detection with a ConvNeXt backbone.
+  Reverse distillation-based visual anomaly detection.
 
 - [CCTV Tailgating Detection](https://github.com/helloimsuhyun/tailgating_detection_simpledemo)  
-  Simple CCTV-based tailgating detection demo.
+  Vision-based security event detection.
 
 - [Vision-based Lane Following](https://github.com/helloimsuhyun/lane_detection)  
-  Camera-based lane detection and steering angle calculation for line following.
+  Lane detection and steering angle estimation.
