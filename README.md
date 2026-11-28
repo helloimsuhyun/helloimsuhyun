@@ -3,13 +3,12 @@
 Focused on robot vision, 3D perception, and manipulation.
 
 - 3D Vision & 6D Pose Estimation
-- Robot Calibration & Visual Grounding
-- Robot Manipulation
+- Robot Calibration & Sensor Fusion
+- Sensor-based Robot Control
 
 🏫 Robotics Engineering @ HYU ERICA  
-🛠️ Python · PyTorch · ROS2 · OpenCV  
+🛠️ Python · PyTorch · ROS2 · OpenCV · Open3D · PCL
 📫 chsuk02@hanyang.ac.kr  
-📄 [CV](./Suhyun_Choi_CV___.pdf)
 
 ---
 
